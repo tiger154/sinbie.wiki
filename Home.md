@@ -13,7 +13,11 @@ Note: bootstrap/compiled.php has to be cleared first, so run php artisan clear-c
 
 ### Testing 
   - For stable development we have to implement unit testing. All default envirements are set properly 
-    So just run command 'phpunit' on root 
+    So just run command below
+
+```
+phpunit
+``` 
 
 
 
