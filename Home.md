@@ -19,6 +19,8 @@ Note: bootstrap/compiled.php has to be cleared first, so run php artisan clear-c
 phpunit
 ``` 
 
+## Travis 
+  - We set all environment for Travis, So when we push we can see all status! cool! 
 
 
 
