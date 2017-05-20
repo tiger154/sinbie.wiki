@@ -11,5 +11,10 @@ php artisan ide-helper:generate
 ```
 Note: bootstrap/compiled.php has to be cleared first, so run php artisan clear-compiled before generating (and php artisan optimize after).
 
+### Testing 
+  - For stable development we have to implement unit testing. All default envirements are set properly 
+    So just run command 'phpunit' on root 
+
+
 
 
