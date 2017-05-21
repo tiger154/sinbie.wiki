@@ -6,6 +6,12 @@
   - You can see our unit testing status with coverage status: {url}/code-coverage
 
 
+## How to do
+ - When you add any new function or edit, please add unit testing as well. 
+ - You can check sample test on /tests/app/Http/Controllers/QuestionControllerTest.php
+
+
+
 ## Sinbie's test environment setting 
  - Even though we are using Homestead latest version it doesn't means automatically we can use it, 
    we need to configure some extra stuff, first of all coverage need x-debug extension. check more detail below
