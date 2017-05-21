@@ -1,3 +1,12 @@
+### CI and code management 
+  For stable development we use phpUnit Testing, Travis CI and Coveralls 
+ - php v7.0+, requirements
+ - phpunit v5.6.0
+ - php-coveralls v1.0.1
+ - php Xdebug extension v2.5.0+
+
+
+
 ## Travis setting
 
 1. .env.travis
